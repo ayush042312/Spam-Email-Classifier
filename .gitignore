@@ -1,0 +1,22 @@
+# Ignore data folder
+data/
+
+# Ignore images
+image.png
+
+# Ignore trained model files
+model.pkl
+vectorizer.pkl
+
+# Ignore extra README
+README1.md
+
+# Ignore requirements file
+requirements.txt
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
